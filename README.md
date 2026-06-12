@@ -1,2 +1,1 @@
-# student_data
-This is the student Details information
+How to Get Started: Make This Project Your Website
